@@ -88,6 +88,7 @@ export default function AdminPanel({ products, loading, onDelete, onStockChange,
         formCategory={formCategory} setFormCategory={setFormCategory}
         formQuantity={formQuantity} setFormQuantity={setFormQuantity}
         formImageUrl={formImageUrl} setFormImageUrl={setFormImageUrl}
+        setFormImageFile={setFormImageFile}
 
         editingId={editingId}
         handleSubmit={handleSubmit}
